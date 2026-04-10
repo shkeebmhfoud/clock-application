@@ -1,0 +1,32 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+	<title id="title">Clock application logo</title>
+	<desc id="desc">A modern circular clock icon with teal ring, warm sunrise accent, and clean hands.</desc>
+	<defs>
+		<linearGradient id="ring" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#7DD3E8" />
+			<stop offset="1" stop-color="#2B9DB5" />
+		</linearGradient>
+		<linearGradient id="face" x1="72" y1="72" x2="184" y2="184" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#FDFBF6" />
+			<stop offset="1" stop-color="#E9E4DB" />
+		</linearGradient>
+		<linearGradient id="accent" x1="122" y1="98" x2="160" y2="140" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#F6C26B" />
+			<stop offset="1" stop-color="#E88B5A" />
+		</linearGradient>
+		<filter id="shadow" x="34" y="34" width="188" height="188" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#10212B" flood-opacity="0.18" />
+		</filter>
+	</defs>
+	<circle cx="128" cy="128" r="102" fill="url(#ring)" filter="url(#shadow)" />
+	<circle cx="128" cy="128" r="84" fill="url(#face)" />
+	<circle cx="128" cy="128" r="72" fill="#FFFFFF" opacity="0.55" />
+	<circle cx="128" cy="128" r="8" fill="#14313A" />
+	<path d="M128 62C128 62 146 66 156 78" stroke="url(#accent)" stroke-width="14" stroke-linecap="round" />
+	<path d="M128 128L128 82" stroke="#14313A" stroke-width="12" stroke-linecap="round" />
+	<path d="M128 128L164 150" stroke="#14313A" stroke-width="12" stroke-linecap="round" />
+	<path d="M128 44V56" stroke="#F8FBFC" stroke-width="8" stroke-linecap="round" opacity="0.95" />
+	<path d="M128 200V212" stroke="#F8FBFC" stroke-width="8" stroke-linecap="round" opacity="0.95" />
+	<path d="M44 128H56" stroke="#F8FBFC" stroke-width="8" stroke-linecap="round" opacity="0.95" />
+	<path d="M200 128H212" stroke="#F8FBFC" stroke-width="8" stroke-linecap="round" opacity="0.95" />
+</svg>
